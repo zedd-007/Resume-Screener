@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; --bg:#eef1f6; --ink:#17233b; --field:#fff; --hit:#c9f26b; --gap:#ffb8c9; --blue:#2746c7; }
+@media (prefers-color-scheme: dark) { :root { --bg:#141b2b; --ink:#e8ecf5; --field:#1e2840; --hit:#3f5c12; --gap:#7c2a45; --blue:#8aa0ff; } }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.6 Georgia, serif; }
+main { max-width:40rem; margin:auto; padding:2rem 1rem; }
+h1, .score { font-size:2.6rem; line-height:1.1; margin:1.5rem 0 .5rem; }
+h2 { font-size:1.15rem; margin-top:2rem; }
+label { display:block; margin:1rem 0; font-weight:bold; }
+input, textarea { display:block; box-sizing:border-box; width:100%; margin-top:.4rem; padding:.6rem; font:inherit; background:var(--field); color:inherit; border:1px solid var(--blue); }
+button { font:inherit; padding:.6rem 1.4rem; background:var(--blue); color:var(--bg); border:0; cursor:pointer; }
+button:disabled { opacity:.6; }
+ul { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:.5rem; }
+li { padding:0 .4rem; }
+.hit { background:var(--hit); } .gap { background:var(--gap); }
