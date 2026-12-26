@@ -6,7 +6,7 @@ from matcher import analyse
 MAX_BYTES = 2 * 1024 * 1024
 app = FastAPI(title="Resume Screener API")
 app.add_middleware(CORSMiddleware,
-    allow_origins=["http://localhost:5173", "https://resumescreener-phi.vercel.app"],
+    allow_origins=["*"],
     allow_methods=["*"], allow_headers=["*"])
 
 def read_text(name: str, data: bytes) -> str:
